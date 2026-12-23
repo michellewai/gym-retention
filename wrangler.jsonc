@@ -9,4 +9,6 @@
     // Send unknown URLs to index.html, so React can handle page routes later.
     "not_found_handling": "single-page-application",
   },
+  // Turns on preview links for pull requests. It can be empty, but must be here.
+  "previews": {},
 }

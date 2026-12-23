@@ -34,4 +34,4 @@ npm install
 npm run dev
 ```
 
-Run the tests with `npm test`. The other checks are `npm run typecheck`, `npm run lint` and `npm run format:check`.
+Run the tests with `npm test`, or run formatting, lint, type and test checks together with `npm run check`.

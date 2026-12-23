@@ -6,7 +6,7 @@ A dashboard for climbing gym owners and staff: see which members are at risk of 
 
 - `npm run dev`: start the dev server
 - `npm test`: run tests once (`npm run test:watch` reruns on save)
-- `npm run typecheck`, `npm run lint`, `npm run format:check`: checks
+- `npm run check`: run formatting, lint, typecheck and tests; do this before each commit
 - `npm run format`: fix formatting
 - `npm run build`: production build
 

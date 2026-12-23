@@ -5,6 +5,8 @@ import App from './App'
 test('shows the heading', () => {
   render(<App />)
 
-  const heading = screen.getByRole('heading', { name: 'Climbing Gym Retention' })
+  const heading = screen.getByRole('heading', {
+    name: 'Climbing Gym Retention',
+  })
   expect(heading).toBeInTheDocument()
 })

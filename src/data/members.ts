@@ -38,6 +38,34 @@ export const members: Member[] = [
       -100,
     ].map((days) => daysFromToday(today, days)),
   },
+  // Slowing down: from 6 visits a month to 3, and renewing soon
+  {
+    id: "3",
+    firstName: "Maya",
+    lastName: "Chen",
+    membershipType: "annual",
+    joinDate: daysFromToday(today, -340),
+    renewalDate: daysFromToday(today, 25),
+    visits: [
+      // last 30 days
+      -6, -15, -24,
+      // the 90 days before that
+      -35, -39, -44, -48, -53, -58, -62, -67, -72, -76, -81, -86, -90, -95,
+      -100, -104, -109, -114,
+      // older
+      -135, -160, -190, -220, -255, -290, -320, -340,
+    ].map((days) => daysFromToday(today, days)),
+  },
+  // Just joined: too new to compare
+  {
+    id: "4",
+    firstName: "Sam",
+    lastName: "Rivera",
+    membershipType: "monthly",
+    joinDate: daysFromToday(today, -12),
+    renewalDate: daysFromToday(today, 18),
+    visits: [-2, -5, -9, -12].map((days) => daysFromToday(today, days)),
+  },
 ];
 
 function daysFromToday(today: Date, days: number, hour = 18): Date {

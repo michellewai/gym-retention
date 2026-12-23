@@ -1,0 +1,12 @@
+{
+  // Must match the project name in the Cloudflare dashboard.
+  "name": "gym-retention",
+  // Pins Cloudflare's behaviour to this date, so later updates can't break the app.
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    // The folder `npm run build` creates.
+    "directory": "./dist",
+    // Send unknown URLs to index.html, so React can handle page routes later.
+    "not_found_handling": "single-page-application",
+  },
+}

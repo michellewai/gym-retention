@@ -21,6 +21,10 @@ This dashboard is for climbing gym owners and staff. It will show which members 
 - **Frontend first.** The app will start with sample data behind a small API layer, so a real backend can be added later without rewriting the components.
 - **Few libraries.** State and data fetching will start with React's built-in tools. A library gets added only when it solves a problem the app actually has.
 
+## Known limitations
+
+- **The risk rule compares averages.** It checks a member's visits in the last 30 days against their 30-day average over the 90 days before. That average hides how the visits were spread out: 12 visits in one month looks the same as 4 visits in each of three. Comparing month by month, or using the median month, would show this.
+
 ## Built with
 
 React, TypeScript and Vite. Tested with Vitest and React Testing Library.

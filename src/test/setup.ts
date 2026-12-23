@@ -1,9 +1,9 @@
 // Adds matchers such as toBeInTheDocument() to every test.
-import '@testing-library/jest-dom/vitest'
-import { cleanup } from '@testing-library/react'
-import { afterEach } from 'vitest'
+import "@testing-library/jest-dom/vitest";
+import { cleanup } from "@testing-library/react";
+import { afterEach } from "vitest";
 
 // Remove rendered components so one test can't affect the next.
 afterEach(() => {
-  cleanup()
-})
+  cleanup();
+});
